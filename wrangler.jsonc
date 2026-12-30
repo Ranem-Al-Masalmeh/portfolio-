@@ -6,6 +6,9 @@
   // .assetsignore lists what stays out.
   "assets": { "directory": "./" },
   "routes": [{ "pattern": "ranem.al-masalmeh.com", "custom_domain": true }],
+  // Keep the workers.dev addresses on, as set in the dashboard.
+  "workers_dev": true,
+  "preview_urls": true,
   // Gives every pull request its own preview copy of the site.
   "previews": {}
 }
