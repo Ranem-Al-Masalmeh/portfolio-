@@ -5,5 +5,7 @@
   // The site is plain files, so Cloudflare serves this folder as it is.
   // .assetsignore lists what stays out.
   "assets": { "directory": "./" },
-  "routes": [{ "pattern": "ranem.al-masalmeh.com", "custom_domain": true }]
+  "routes": [{ "pattern": "ranem.al-masalmeh.com", "custom_domain": true }],
+  // Gives every pull request its own preview copy of the site.
+  "previews": {}
 }
