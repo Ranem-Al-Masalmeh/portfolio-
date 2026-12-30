@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ranem Al-Masalmeh | Creative developer</title>
+  <meta name="description" content="Ranem Al-Masalmeh is a creative developer in Halifax, making small worlds out of code.">
+  <meta property="og:title" content="Ranem Al-Masalmeh">
+  <meta property="og:description" content="A creative developer in Halifax, making small worlds out of code.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#CBE1F8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&family=Figtree:wght@400;500;600&family=Noto+Kufi+Arabic:wght@600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Shapes shared by the drawings below -->
+  <svg class="defs" aria-hidden="true" width="0" height="0">
+    <defs>
+      <clipPath id="sphere"><circle r="86"/></clipPath>
+      <radialGradient id="shade" cx="0.32" cy="0.26" r="0.85">
+        <stop offset="0" stop-color="#fff" stop-opacity="0.75"/>
+        <stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+        <stop offset="1" stop-color="#5B4A8C" stop-opacity="0.38"/>
+      </radialGradient>
+      <path id="sparkle" d="M0 -10q1 9 10 10q-9 1 -10 10q-1 -9 -10 -10q9 -1 10 -10z"/>
+      <g id="planet-sparkles">
+      <use class="twinkle" href="#sparkle" fill="#B3A2E6" transform="translate(-128 -72) scale(0.9)" style="animation-delay: 0s"/>
+      <use class="twinkle" href="#sparkle" fill="#F29DB8" transform="translate(142 74) scale(0.8)" style="animation-delay: -1.5s"/>
+      <use class="twinkle" href="#sparkle" fill="#fff" transform="translate(-96 92) scale(0.5)" style="animation-delay: -2.4s"/>
+      <use class="twinkle" href="#sparkle" fill="#fff" transform="translate(92 -98) scale(0.5)" style="animation-delay: -3s"/>
+      </g>
+    </defs>
+  </svg>
+
+  <div class="stars" aria-hidden="true"></div>
+
+  <header>
+    <nav aria-label="Main">
+      <div class="sky-picker" role="group" aria-label="Change the sky">
+        <button type="button" data-sky="dawn" aria-pressed="true">Dawn</button>
+        <button type="button" data-sky="day" aria-pressed="false">Day</button>
+        <button type="button" data-sky="dusk" aria-pressed="false">Dusk</button>
+      </div>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <div class="intro">
+      <h1>Ranem <span>Al-Masalmeh</span></h1>
+      <p>I'm a creative developer in Halifax, making small worlds out of code.</p>
+    </div>
+
+    <div class="horizon">
+      <svg aria-hidden="true" viewBox="0 -100 1000 1100">
+        <defs>
+          <clipPath id="world"><circle cx="500" cy="500" r="500"/></clipPath>
+          <radialGradient id="world-light" cx="0.4" cy="0.02" r="0.7">
+            <stop offset="0" stop-color="#fff" stop-opacity="0.8"/>
+            <stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="500" cy="500" r="514" fill="#fff" opacity="0.4"/>
+        <g clip-path="url(#world)">
+          <rect width="1000" height="1000" fill="#FFD3DD"/>
+          <g class="drift">
+            <g id="clouds">
+                <path transform="translate(40 90)" d="M0 0q60 -34 130 -12t150 -8 140 18q-50 26 -130 14t-150 12 -140 -24z" fill="#F9B7CB" opacity="0.75"/>
+                <path transform="translate(520 60) scale(1.1)" d="M0 0q60 -34 130 -12t150 -8 140 18q-50 26 -130 14t-150 12 -140 -24z" fill="#F9B7CB" opacity="0.75"/>
+                <path transform="translate(300 170) scale(1.2)" d="M0 0q60 -34 130 -12t150 -8 140 18q-50 26 -130 14t-150 12 -140 -24z" fill="#FFF3E4" opacity="0.8"/>
+                <path transform="translate(820 150)" d="M0 0q60 -34 130 -12t150 -8 140 18q-50 26 -130 14t-150 12 -140 -24z" fill="#FFF3E4" opacity="0.8"/>
+                <path transform="translate(0 240)" d="M0 0q60 -34 130 -12t150 -8 140 18q-50 26 -130 14t-150 12 -140 -24z" fill="#CDB9F1" opacity="0.6"/>
+                <path transform="translate(620 250) scale(1.1)" d="M0 0q60 -34 130 -12t150 -8 140 18q-50 26 -130 14t-150 12 -140 -24z" fill="#CDB9F1" opacity="0.6"/>
+            </g>
+            <use href="#clouds" x="1000"/>
+          </g>
+          <rect width="1000" height="1000" fill="url(#world-light)"/>
+        </g>
+        <!-- Lighthouse -->
+        <g transform="rotate(-17 500 500)" stroke="#3A3560" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M486 3l5 -62h18l5 62z" fill="#fff"/>
+          <path d="M489.5 -38h21l1.5 17h-24z" fill="#F58CAB"/>
+          <path d="M490 -59v-15h20v15z" fill="#FFE08A"/>
+          <path d="M487 -74l13 -13 13 13z" fill="#F58CAB"/>
+          <path class="twinkle" d="M518 -70l34 -10M518 -64l36 3M482 -70l-34 -10M482 -64l-36 3" fill="none"/>
+        </g>
+        <!-- Tulips -->
+        <g transform="rotate(19 500 500)" stroke="#3A3560" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M488 3q-2 -14 0 -26M488 -4q9 -3 11 -12M512 3q2 -10 0 -18" fill="none"/>
+          <path d="M481 -36l4 5 3 -7 3 7 4 -5q3 14 -7 14t-7 -14z" fill="#FFE08A"/>
+          <path d="M505 -27l4 5 3 -7 3 7 4 -5q3 14 -7 14t-7 -14z" fill="#F58CAB"/>
+        </g>
+      </svg>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="about" class="about">
+      <div class="portrait">
+        <!-- To use a photo, add photo.jpg to this folder and replace the span with:
+             <img src="photo.jpg" alt="Ranem smiling"> -->
+        <span lang="ar" dir="rtl">رنيم</span>
+      </div>
+      <div>
+        <h2>Hi, I'm Ranem</h2>
+        <p>I study computer science at Dalhousie in Halifax. I care how things work and how they feel, so I design them and then I build them.</p>
+        <p>I speak English and Arabic, I make my own posters, and I like filling a room with people who build things.</p>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <h2>My little solar system</h2>
+      <div class="system">
+        <article>
+          <svg class="planet" aria-hidden="true" viewBox="-170 -112 340 224">
+            <g transform="rotate(-14)" fill="none"><path d="M-150 0A150 40 0 0 1 150 0" stroke="#F6C9DC" stroke-width="17"/><path d="M-150 0A150 40 0 0 1 150 0" stroke="#fff" stroke-width="4"/></g>
+            <g clip-path="url(#sphere)">
+              <rect x="-90" y="-90" width="180" height="180" fill="#FFC9A6"/>
+              <g transform="rotate(-14)"><g class="spin" style="animation-duration: 26s">
+                <g id="amic-surface">
+                <path d="M-90 -58q43 -8 86 0t86 0 86 0 86 0v18q-43 8 -86 0t-86 0 -86 0 -86 0z" fill="#FFD9B8"/>
+                <path d="M-90 -16q43 -10 86 0t86 0 86 0 86 0v24q-43 10 -86 0t-86 0 -86 0 -86 0z" fill="#FFB9A3"/>
+                <path d="M-90 32q43 -8 86 0t86 0 86 0 86 0v16q-43 8 -86 0t-86 0 -86 0 -86 0z" fill="#FFE4C4"/>
+                </g>
+                <use href="#amic-surface" x="344"/>
+              </g></g>
+              <circle r="86" fill="url(#shade)"/>
+            </g>
+            <g transform="rotate(-14)" fill="none"><path d="M-150 0A150 40 0 0 0 150 0" stroke="#F6C9DC" stroke-width="17"/><path d="M-150 0A150 40 0 0 0 150 0" stroke="#fff" stroke-width="4"/></g>
+            <use href="#planet-sparkles"/>
+          </svg>
+          <h3>AMIC</h3>
+          <p>A brand new hackathon for Muslim students across Atlantic Canada. I started it, and it launches in 2027.</p>
+          <a href="https://github.com/atlantic-muslim-innovation-challenge">Follow AMIC on GitHub</a>
+        </article>
+        <article>
+          <svg class="planet" aria-hidden="true" viewBox="-170 -112 340 224">
+            <g clip-path="url(#sphere)">
+              <rect x="-90" y="-90" width="180" height="180" fill="#C6EDD3"/>
+              <g transform="rotate(-14)"><g class="spin" style="animation-duration: 34s">
+                <g id="dalpal-surface">
+                <ellipse cx="-40" cy="-30" rx="34" ry="18" fill="#A5DDC0"/>
+                <ellipse cx="40" cy="20" rx="46" ry="20" fill="#A5DDC0"/>
+                <ellipse cx="120" cy="-36" rx="30" ry="14" fill="#EAF8E4"/>
+                <ellipse cx="170" cy="30" rx="40" ry="22" fill="#A5DDC0"/>
+                <ellipse cx="216" cy="-20" rx="24" ry="12" fill="#EAF8E4"/>
+                </g>
+                <use href="#dalpal-surface" x="344"/>
+              </g></g>
+              <circle r="86" fill="url(#shade)"/>
+            </g>
+            <use href="#planet-sparkles"/>
+          </svg>
+          <h3>DalPal</h3>
+          <p>A wellness app for students, where your deadlines and your mental health share one small world.</p>
+        </article>
+        <article>
+          <svg class="planet" aria-hidden="true" viewBox="-170 -112 340 224">
+            <g clip-path="url(#sphere)">
+              <rect x="-90" y="-90" width="180" height="180" fill="#FFC0D3"/>
+              <g transform="rotate(-14)"><g class="spin" style="animation-duration: 40s">
+                <g id="emotif-surface">
+                <ellipse cx="-30" cy="40" rx="22" ry="16" fill="#F595B4" opacity="0.7"/>
+                <ellipse cx="24" cy="-44" rx="16" ry="11" fill="#F595B4" opacity="0.7"/>
+                <ellipse cx="100" cy="14" rx="26" ry="18" fill="#F595B4" opacity="0.7"/>
+                <ellipse cx="160" cy="-40" rx="18" ry="12" fill="#F595B4" opacity="0.7"/>
+                <ellipse cx="216" cy="36" rx="20" ry="14" fill="#F595B4" opacity="0.7"/>
+                </g>
+                <use href="#emotif-surface" x="344"/>
+              </g></g>
+              <circle r="86" fill="url(#shade)"/>
+            </g>
+            <path d="M-26 -8v3M26 -8v3M-20 16q20 20 40 0" fill="none" stroke="#6B2C4C" stroke-width="5" stroke-linecap="round"/>
+            <use href="#planet-sparkles"/>
+          </svg>
+          <h3>Emotif</h3>
+          <p>An AI check-in that asks how you feel, then helps with your calendar. It won 3rd place at a hackathon.</p>
+        </article>
+        <article>
+          <svg class="planet" aria-hidden="true" viewBox="-170 -112 340 224">
+            <g transform="rotate(16)" fill="none"><path d="M-150 0A150 40 0 0 1 150 0" stroke="#CDBDF3" stroke-width="17"/><path d="M-150 0A150 40 0 0 1 150 0" stroke="#fff" stroke-width="4"/></g>
+            <g clip-path="url(#sphere)">
+              <rect x="-90" y="-90" width="180" height="180" fill="#B4D7F8"/>
+              <g transform="rotate(16)"><g class="spin" style="animation-duration: 22s">
+                <g id="tictectoe-surface">
+                <path d="M-90 -48q43 -6 86 0t86 0 86 0 86 0v14q-43 6 -86 0t-86 0 -86 0 -86 0z" fill="#D9EEFF"/>
+                <path d="M-90 -8q43 -12 86 0t86 0 86 0 86 0v20q-43 12 -86 0t-86 0 -86 0 -86 0z" fill="#8FBFF0"/>
+                <path d="M-90 40q43 -6 86 0t86 0 86 0 86 0v14q-43 6 -86 0t-86 0 -86 0 -86 0z" fill="#D9EEFF"/>
+                </g>
+                <use href="#tictectoe-surface" x="344"/>
+              </g></g>
+              <circle r="86" fill="url(#shade)"/>
+            </g>
+            <g transform="rotate(16)" fill="none"><path d="M-150 0A150 40 0 0 0 150 0" stroke="#CDBDF3" stroke-width="17"/><path d="M-150 0A150 40 0 0 0 150 0" stroke="#fff" stroke-width="4"/></g>
+            <circle cx="118" cy="-66" r="13" fill="#FFE9A8"/><circle cx="118" cy="-66" r="13" fill="url(#shade)"/>
+            <circle cx="-122" cy="56" r="8" fill="#FFC7D8"/><circle cx="-122" cy="56" r="8" fill="url(#shade)"/>
+            <use href="#planet-sparkles"/>
+          </svg>
+          <h3>TicTecToe</h3>
+          <p>A social platform made for research. I cared most about making it easy for everyone to use.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <svg aria-hidden="true" viewBox="0 0 120 120">
+      <path d="M78 8a54 54 0 1 0 34 74A46 46 0 0 1 78 8z" fill="#FFE08A" stroke="#3A3560" stroke-width="3" stroke-linejoin="round"/>
+      <use class="twinkle" href="#sparkle" fill="#F58CAB" transform="translate(88 55) scale(1.1)"/>
+    </svg>
+    <h2>Come say hi</h2>
+    <div class="contact-links">
+      <a href="mailto:ranem.masalmeh@dal.ca">ranem.masalmeh@dal.ca</a>
+      <a href="https://www.linkedin.com/in/ranem-al-masalmeh/">LinkedIn</a>
+      <a href="https://github.com/Ranem-Al-Masalmeh">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>
